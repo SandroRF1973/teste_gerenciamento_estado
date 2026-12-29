@@ -1,4 +1,4 @@
-import 'package:reatividade_mixin/contracts/observable.dart';
+import 'package:teste_gerenciamento_estado/contracts/observable.dart';
 
 class ChangeState implements Observable {
   final List<void Function()> _callbacks = [];

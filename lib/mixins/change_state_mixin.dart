@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:reatividade_mixin/controllers/change_state.dart';
-import 'package:reatividade_mixin/controllers/state_observable.dart';
+import 'package:teste_gerenciamento_estado/controllers/change_state.dart';
+import 'package:teste_gerenciamento_estado/controllers/state_observable.dart';
 
 mixin ChangeStateMixin<T extends StatefulWidget> on State<T> {
   final List<ChangeState> _changeStates = [];

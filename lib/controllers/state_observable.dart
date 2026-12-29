@@ -1,5 +1,5 @@
-import 'package:reatividade_mixin/contracts/observable_state.dart';
-import 'package:reatividade_mixin/controllers/change_state.dart';
+import 'package:teste_gerenciamento_estado/contracts/observable_state.dart';
+import 'package:teste_gerenciamento_estado/controllers/change_state.dart';
 
 class StateObservable<T> extends ChangeState implements ObservableState {
   T _state;
